@@ -1,0 +1,11 @@
+http-port: 8765
+update-interval-seconds: 60
+# 再起動予定UNIXタイム（秒）。指定がなければ restart-interval-seconds を使う
+restart-timestamp: 0
+# もしくは起点からの秒数
+restart-interval-seconds: 3600
+server-name: "SEA Dollar"
+# ローカルの画像パス（環境で変換してURLにするか、直接ホスト可能なURLを入れてください）
+logo_url: "./SeaDollar.png"
+# 任意：Botに送る受信用エンドポイント（Bot側で受け付けるHTTPエンドポイント）
+discord-push-url: ""
